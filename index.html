@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TalentPulse - Premier Job Portal and Interview Preparation platform featuring Aptitude practice, Topic-wise DSA sheet, Core Technical Notes, Company Hiring Process Guides, and Recruiter Applicant Tracking.">
+  <meta name="keywords" content="Job Portal, DSA Sheet, Interview Preparation, Aptitude Practice, Technical Notes, Company Exam Pattern, Software Engineering Jobs">
+  <title>TalentPulse - Job Board & Career Preparation Suite</title>
+  
+  <!-- SVG Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%236366f1%22/><text y=%22.9em%22 font-size=%2265%22 font-weight=%22bold%22 fill=%22white%22 x=%2215%22>TP</text></svg>">
+  
+  <!-- CSS Design System -->
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Navbar Header -->
+    <header class="navbar">
+      <div class="brand">
+        <div class="brand-icon">TP</div>
+        <div class="brand-text">TalentPulse</div>
+      </div>
+
+      <nav>
+        <ul class="nav-links">
+          <li class="nav-item active" data-tab="jobs">💼 Job Board</li>
+          <li class="nav-item" data-tab="prep">🧠 Prep Hub</li>
+          <li class="nav-item" data-tab="dsa">🎯 Topic-Wise DSA Sheet</li>
+          <li class="nav-item" data-tab="company">🏢 Company Exam Patterns</li>
+          <li class="nav-item" data-tab="dashboard">📊 My Dashboard</li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="role-badge" id="role-toggle-btn">👤 Mode: Candidate</button>
+        <button class="theme-toggle-btn" id="theme-toggle-btn" title="Toggle Light/Dark Theme">☀️</button>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="main-content" id="main-content">
+      <!-- Dynamic View Component Rendered Here -->
+    </main>
+
+    <!-- Footer -->
+    <footer style="border-top: 1px solid var(--border-color); padding: 2rem; text-align: center; color: var(--text-muted); font-size: 0.88rem; margin-top: auto;">
+      <div style="max-width: 1440px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+        <div>© 2026 TalentPulse Inc. Empowering tech careers & interview success worldwide.</div>
+        <div style="display: flex; gap: 1.5rem;">
+          <a href="#" style="color: var(--text-secondary); text-decoration: none;">Privacy Policy</a>
+          <a href="#" style="color: var(--text-secondary); text-decoration: none;">Terms of Service</a>
+          <a href="#" style="color: var(--text-secondary); text-decoration: none;">DSA Sheet SDE Curation</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Global Modal Overlay -->
+  <div class="modal-overlay" id="modal-overlay"></div>
+
+  <!-- Global Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Main JavaScript Module -->
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
